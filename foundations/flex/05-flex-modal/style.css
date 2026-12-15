@@ -20,8 +20,6 @@ body {
   width: 480px;
   border-radius: 10px;
   box-shadow: 2px 4px 16px rgba(0,0,0,.2);
-
-
   display: flex;
   padding: 15px;
   gap: 16px;
@@ -55,8 +53,6 @@ body {
   justify-content: center;
   border: 1px solid #eee;
   padding: 0;
-
-
   margin-left: auto;
 }
 
@@ -77,9 +73,6 @@ button.cancel {
   border: 1px solid #ddd;
   color: royalblue;
 }
-
-
-/*ONLY NEW SELECTORS GO HERE (SOME CHANGES WERE MADE TO PRE-EXISTING RULES)*/
 
 .header {
   display: flex;
