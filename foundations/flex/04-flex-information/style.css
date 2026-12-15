@@ -1,5 +1,6 @@
 body {
   font-family: 'Courier New', Courier, monospace;
+  text-align: center;
 }
 
 img {
@@ -10,7 +11,6 @@ img {
 .title {
   font-size: 36px;
   font-weight: 900;
-  text-align: center;
   margin-bottom: 32px;
 }
 
@@ -28,10 +28,7 @@ img {
 }
 
 .plant {
-  flex: 0 1 200px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  max-width: 200px;
 }
 
 .container {
@@ -39,12 +36,3 @@ img {
   gap: 52px;
   justify-content: center;
 }
-
-.text {
-  display: flex;
-  flex-wrap: wrap;
-  text-align: center;
-}
-
-/*- All items are centered on the page (horizontally, not vertically).
-- The item text is centered.*/
